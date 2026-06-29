@@ -1,0 +1,15 @@
+# Data (download separately from Kaggle)
+KaggleV2-May-2016.csv
+*.csv
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
